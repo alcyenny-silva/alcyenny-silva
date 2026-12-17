@@ -1,16 +1,21 @@
-## Hi there 👋
+# Olá, eu sou a Alcyenny Silva ☕
 
-<!--
-**alcyenny-silva/alcyenny-silva** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Sou estudante de **Sistemas de Informação** e desenvolvedora Front-end em formação. Estou construindo minha trajetória na tecnologia com estudos e projetos práticos, incluindo o Programa Trilhas.
 
-Here are some ideas to get you started:
+## Tecnologias e conhecimentos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML, CSS e JavaScript
+- Interfaces responsivas e acessibilidade na Web
+- Git e GitHub
+
+## Projetos
+
+- [Portfólio pessoal](https://alcyenny-silva.github.io/meu-portfolio/) — apresentação da minha trajetória e dos meus trabalhos.
+- [Formulário de inscrição — Desafio 2 do Programa Trilhas](https://alcyenny-silva.github.io/meu-portfolio/projetos/formulario/) — interface responsiva com validações e máscaras de entrada.
+- [Agenda Leve](https://alcyenny-silva.github.io/meu-portfolio/projetos/agenda-leve/) — organizador de tarefas com filtros e armazenamento local.
+- [Casa Maré](https://alcyenny-silva.github.io/meu-portfolio/projetos/casa-mare/) — landing page responsiva com cardápio filtrável.
+
+## Onde me encontrar
+
+- GitHub: [@alcyenny-silva](https://github.com/alcyenny-silva)
+- Portfólio: [alcyenny-silva.github.io/meu-portfolio](https://alcyenny-silva.github.io/meu-portfolio/)
